@@ -24,10 +24,10 @@
 
 ### Latest Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Apache Kafka Explained Through a Payment System: From One Transaction to Millions of Events](https://vipulvyas.medium.com/apache-kafka-explained-through-a-payment-system-from-one-transaction-to-millions-of-events-76e7b750aa4f?source=rss-1f5b5f622e7------2)
 - [The Complete Guide to CDN &lpar;Part 3&rpar;: Mastering CDN Caching](https://vipulvyas.medium.com/the-complete-guide-to-cdn-part-3-mastering-cdn-caching-68f7e1d09a2a?source=rss-1f5b5f622e7------2)
 - [The Complete Guide to CDN &lpar;Part 2&rpar;: What Really Happens After You Type a URL?](https://vipulvyas.medium.com/the-complete-guide-to-cdn-part-2-what-really-happens-after-you-type-a-url-4103009c4049?source=rss-1f5b5f622e7------2)
 - [The Complete Guide to CDN &lpar;Part 1&rpar;: Why Every Software Engineer Should Understand CDNs](https://vipulvyas.medium.com/the-complete-guide-to-cdn-part-1-why-every-software-engineer-should-understand-cdns-e0b5b1482f7a?source=rss-1f5b5f622e7------2)
-- [Message Queues in System Design: The Backbone of Scalable Systems](https://vipulvyas.medium.com/message-queues-in-system-design-the-backbone-of-scalable-systems-95b900311c3e?source=rss-1f5b5f622e7------2)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
