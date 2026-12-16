@@ -24,10 +24,10 @@
 
 ### Latest Blogs posts
 <!-- BLOG-POST-LIST:START -->
+- [Designing a Sync-to-Async UPI Payment System: How to Handle 10,000 TPS Without Freezing Your Users](https://vipulvyas.medium.com/designing-a-sync-to-async-upi-payment-system-how-to-handle-10-000-tps-without-freezing-your-users-db1ffe4c1123?source=rss-1f5b5f622e7------2)
 - [Apache Kafka Explained Through a Payment System: From One Transaction to Millions of Events](https://vipulvyas.medium.com/apache-kafka-explained-through-a-payment-system-from-one-transaction-to-millions-of-events-76e7b750aa4f?source=rss-1f5b5f622e7------2)
 - [The Complete Guide to CDN &lpar;Part 3&rpar;: Mastering CDN Caching](https://vipulvyas.medium.com/the-complete-guide-to-cdn-part-3-mastering-cdn-caching-68f7e1d09a2a?source=rss-1f5b5f622e7------2)
 - [The Complete Guide to CDN &lpar;Part 2&rpar;: What Really Happens After You Type a URL?](https://vipulvyas.medium.com/the-complete-guide-to-cdn-part-2-what-really-happens-after-you-type-a-url-4103009c4049?source=rss-1f5b5f622e7------2)
-- [The Complete Guide to CDN &lpar;Part 1&rpar;: Why Every Software Engineer Should Understand CDNs](https://vipulvyas.medium.com/the-complete-guide-to-cdn-part-1-why-every-software-engineer-should-understand-cdns-e0b5b1482f7a?source=rss-1f5b5f622e7------2)
 <!-- BLOG-POST-LIST:END -->
 
 <br/>  
